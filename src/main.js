@@ -135,14 +135,14 @@ const track = gallery?.querySelector('[data-gallery-track]')
 
 if (gallery && track) {
   const photos = [
-    { src: '/images/storefront.jpg', alt: 'Bagian depan dan teras Platon Coffee' },
-    { src: '/images/cappuccino.jpg', alt: 'Cappuccino di cangkir merah dengan latte art' },
-    { src: '/images/mie-kari.jpg', alt: 'Semangkuk mie kari dengan telur setengah matang' },
-    { src: '/images/nasi-goreng.jpg', alt: 'Nasi goreng kampung dengan telur mata sapi' },
-    { src: '/images/tapegato.jpg', alt: 'Tapegato dengan es krim vanila' },
-    { src: '/images/cake.jpg', alt: 'Sepotong cake cokelat di piring putih' },
-    { src: '/images/iced-latte.jpg', alt: 'Es kopi susu di gelas kaca' },
-    { src: '/images/cappuccino-top.jpg', alt: 'Cappuccino dilihat dari atas' },
+    { src: '/images/storefront.webp', alt: 'Bagian depan dan teras Platon Coffee' },
+    { src: '/images/cappuccino.webp', alt: 'Cappuccino di cangkir merah dengan latte art' },
+    { src: '/images/mie-kari.webp', alt: 'Semangkuk mie kari dengan telur setengah matang' },
+    { src: '/images/nasi-goreng.webp', alt: 'Nasi goreng kampung dengan telur mata sapi' },
+    { src: '/images/tapegato.webp', alt: 'Tapegato dengan es krim vanila' },
+    { src: '/images/cake.webp', alt: 'Sepotong cake cokelat di piring putih' },
+    { src: '/images/iced-latte.webp', alt: 'Es kopi susu di gelas kaca' },
+    { src: '/images/cappuccino-top.webp', alt: 'Cappuccino dilihat dari atas' },
   ]
 
   // Three copies of the set: the strip starts in the middle one.
