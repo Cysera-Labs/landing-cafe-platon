@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Platon Coffee — Kopi &amp; Makanan di Serpong Utara, Tangerang Selatan</title>
+    <meta
+      name="description"
+      content="Platon Coffee, Ruko Crystal Lane No. 21, Jl. Bayangkara Pusdiklantas, Pakualam, Serpong Utara, Tangerang Selatan. Kopi, roti, mie kari, dan menu harian. Buka tiap hari 08.00–20.00."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+
+  <body id="top" class="bg-paper text-ink antialiased">
+    <!-- Header -->
+    <header
+      data-header
+      data-scrolled="false"
+      class="sticky top-0 z-50 border-b border-ink/10 bg-paper/85 backdrop-blur-md transition-shadow duration-300"
+    >
+      <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:h-20 sm:px-8">
+        <a href="#top" class="flex items-baseline gap-2.5">
+          <span class="font-display text-2xl leading-none tracking-tight">Platon</span>
+          <span class="hidden text-[10px] tracking-[0.28em] text-ink-soft uppercase sm:block"
+            >Coffee</span
+          >
+        </a>
+
+        <nav class="hidden items-center gap-8 text-sm text-ink-soft md:flex">
+          <a href="#tempat" class="link-underline hover:text-ink">Tempatnya</a>
+          <a href="#menu" class="link-underline hover:text-ink">Menu</a>
+          <a href="#foto" class="link-underline hover:text-ink">Foto</a>
+          <a href="#ulasan" class="link-underline hover:text-ink">Ulasan</a>
+          <a href="#lokasi" class="link-underline hover:text-ink">Lokasi</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a
+            href="https://www.google.com/maps/dir/?api=1&amp;destination=-6.237491,106.6485182"
+            target="_blank"
+            rel="noopener"
+            class="hidden rounded-full bg-espresso px-5 py-2.5 text-sm font-medium text-paper transition hover:bg-olive md:inline-flex"
+          >
+            Petunjuk arah
+          </a>
+          <button
+            type="button"
+            data-menu-toggle
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Buka menu"
+            class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink/15 transition hover:border-ink/40 md:hidden"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M4 8h16M4 16h16"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile navigation -->
+    <div
+      id="mobile-nav"
+      data-nav-overlay
+      class="nav-overlay fixed inset-0 z-40 hidden bg-paper md:hidden"
+    >
+      <div class="flex h-full flex-col overflow-y-auto px-5 pt-24 pb-8">
+        <nav aria-label="Bagian halaman" class="flex flex-col">
+          <a
+            href="#tempat"
+            style="--d: 60ms"
+            class="nav-item flex items-baseline justify-between border-b border-ink/10 py-4"
+          >
+            <span class="font-display text-3xl">Tempatnya</span>
+            <span class="text-[11px] tracking-[0.2em] text-brick/70">01</span>
+          </a>
+          <a
+            href="#menu"
+            style="--d: 110ms"
+            class="nav-item flex items-baseline justify-between border-b border-ink/10 py-4"
+          >
+            <span class="font-display text-3xl">Menu</span>
+            <span class="text-[11px] tracking-[0.2em] text-brick/70">02</span>
+          </a>
+          <a
+            href="#foto"
+            style="--d: 160ms"
+            class="nav-item flex items-baseline justify-between border-b border-ink/10 py-4"
+          >
+            <span class="font-display text-3xl">Foto</span>
+            <span class="text-[11px] tracking-[0.2em] text-brick/70">03</span>
+          </a>
+          <a
+            href="#ulasan"
+            style="--d: 210ms"
+            class="nav-item flex items-baseline justify-between border-b border-ink/10 py-4"
+          >
+            <span class="font-display text-3xl">Ulasan</span>
+            <span class="text-[11px] tracking-[0.2em] text-brick/70">04</span>
+          </a>
+          <a
+            href="#lokasi"
+            style="--d: 260ms"
+            class="nav-item flex items-baseline justify-between border-b border-ink/10 py-4"
+          >
+            <span class="font-display text-3xl">Lokasi</span>
+            <span class="text-[11px] tracking-[0.2em] text-brick/70">05</span>
+          </a>
+        </nav>
+
+        <div style="--d: 320ms" class="nav-item mt-auto border-t border-ink/10 pt-6">
+          <p class="text-sm leading-relaxed text-ink-soft">
+            Ruko Crystal Lane No. 21, Jl. Bayangkara Pusdiklantas, Pakualam, Serpong Utara.
+          </p>
+          <p class="mt-2 text-sm text-ink-soft">Buka tiap hari, 08.00–20.00</p>
+          <div class="mt-4 flex flex-col gap-2.5">
+            <a
+              href="tel:+628119994133"
+              class="inline-flex min-h-[48px] items-center justify-center rounded-full border border-ink/15 px-5 text-base font-medium transition hover:border-ink/40"
+            >
+              Telepon kedai
+            </a>
+            <a
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=-6.237491,106.6485182"
+              target="_blank"
+              rel="noopener"
+              class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-espresso px-6 text-base font-medium text-paper transition hover:bg-olive"
+            >
+              Petunjuk arah
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- Hero -->
+      <section class="border-b border-ink/10">
+        <div class="mx-auto grid max-w-7xl lg:grid-cols-[1.05fr_1fr]">
+          <div class="px-5 pt-10 pb-10 sm:px-8 sm:pt-14 sm:pb-14 lg:py-24 lg:pr-14">
+            <p class="reveal text-[11px] tracking-[0.28em] text-brick uppercase">
+              Serpong Utara, Tangerang Selatan
+            </p>
+
+            <h1
+              class="reveal font-display mt-5 text-[2.5rem] leading-[1.05] tracking-[-0.01em] text-balance sm:text-6xl lg:text-[4.2rem]"
+            >
+              Kopi, roti, dan menu harian di
+              <em class="text-espresso/75 italic">Ruko Crystal Lane</em>.
+            </h1>
+
+            <p class="reveal mt-5 max-w-md text-base leading-relaxed text-ink-soft sm:mt-6 sm:text-lg">
+              Buka tiap hari 08.00–20.00. Kopi espresso, teh, jus, roti, mie kari, dan nasi goreng
+              kampung — ada ruang ber-AC di dalam dan teras dengan meja kayu.
+            </p>
+
+            <div class="reveal mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center">
+              <a
+                href="#menu"
+                class="inline-flex w-full items-center justify-center rounded-full bg-ink px-6 py-3.5 text-base font-medium text-paper transition hover:bg-espresso sm:w-auto"
+              >
+                Lihat menu
+              </a>
+              <a
+                href="#lokasi"
+                class="inline-flex w-full items-center justify-center rounded-full border border-ink/20 px-6 py-3.5 text-base font-medium transition hover:border-ink/50 sm:w-auto"
+              >
+                Alamat &amp; jam buka
+              </a>
+            </div>
+
+            <dl
+              class="reveal mt-9 grid grid-cols-2 gap-x-6 gap-y-5 border-t border-ink/10 pt-6 sm:flex sm:flex-wrap sm:gap-x-12"
+            >
+              <div>
+                <dt class="text-xs text-ink-soft/70">Rating Google</dt>
+                <dd class="mt-1.5 flex items-baseline gap-2">
+                  <span class="font-display text-2xl">4.7</span>
+                  <span class="text-sm text-ink-soft">402 ulasan</span>
+                </dd>
+              </div>
+              <div>
+                <dt class="text-xs text-ink-soft/70">Hari ini</dt>
+                <dd class="mt-1.5 flex items-center gap-2 text-sm">
+                  <span
+                    data-open-dot
+                    class="inline-block h-1.5 w-1.5 rounded-full bg-sage"
+                    aria-hidden="true"
+                  ></span>
+                  <span data-open-status>Buka tiap hari, 08.00–20.00</span>
+                </dd>
+              </div>
+              <div>
+                <dt class="text-xs text-ink-soft/70">Tempat duduk</dt>
+                <dd class="mt-1.5 text-sm">Indoor &amp; outdoor</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="relative min-h-[280px] overflow-hidden sm:min-h-[420px] lg:min-h-full">
+            <img
+              src="/images/storefront.jpg"
+              alt="Bagian depan Platon Coffee di Ruko Crystal Lane dengan panel kayu dan meja di teras"
+              width="1200"
+              height="910"
+              class="absolute inset-0 h-full w-full object-cover"
+            />
+            <p
+              class="absolute bottom-4 left-4 rounded-full bg-paper/85 px-3 py-1.5 text-[11px] tracking-wide text-ink-soft backdrop-blur"
+            >
+              Ruko Crystal Lane No. 21
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Info strip -->
+      <div class="border-b border-ink/10 bg-cream">
+        <div
+          class="mx-auto grid gap-3 px-5 py-5 text-sm text-ink-soft sm:grid-cols-3 sm:gap-4 sm:px-8"
+        >
+          <p class="flex items-baseline gap-2">
+            <span class="text-[10px] tracking-[0.2em] text-oak-dark uppercase">Jam</span>
+            Tiap hari, 08.00–20.00
+          </p>
+          <p class="flex items-baseline gap-2 sm:justify-center">
+            <span class="text-[10px] tracking-[0.2em] text-oak-dark uppercase">Alamat</span>
+            Ruko Crystal Lane No. 21, Pakualam
+          </p>
+          <p class="flex items-baseline gap-2 sm:justify-end">
+            <span class="text-[10px] tracking-[0.2em] text-oak-dark uppercase">Telepon</span>
+            <a href="tel:+628119994133" class="link-underline hover:text-ink">+62 811-9994-133</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Tempatnya -->
+      <section id="tempat" class="mx-auto max-w-7xl scroll-mt-20 px-5 py-16 sm:px-8 sm:py-24">
+        <div class="grid gap-10 lg:grid-cols-[0.95fr_1fr] lg:gap-20">
+          <div class="reveal lg:sticky lg:top-28">
+            <p class="text-[11px] tracking-[0.28em] text-brick uppercase">01 — Tempatnya</p>
+            <h2 class="font-display mt-5 text-3xl leading-tight sm:text-4xl lg:text-5xl">
+              Kedai kecil di Ruko Crystal Lane
+            </h2>
+            <p class="mt-6 text-base leading-relaxed text-ink-soft sm:text-lg">
+              Platon menempati ruko nomor 21 di Crystal Lane, Pakualam. Halaman depannya dipakai
+              untuk meja kayu panjang, dan di teras ada beberapa kursi.
+            </p>
+            <p class="mt-4 text-base leading-relaxed text-ink-soft sm:text-lg">
+              Di dalam, dinding putih dan panel kayu dengan beberapa meja. Kapasitasnya terbatas,
+              jadi pagi atau lewat jam makan siang paling nyaman untuk kerja atau belajar.
+            </p>
+            <p class="mt-4 text-base leading-relaxed text-ink-soft sm:text-lg">
+              AC cukup dingin, jadi bawa jaket tipis. Colokan listrik terbatas; pilih meja dekat
+              dinding. Hewan peliharaan boleh masuk, baik di dalam maupun di teras.
+            </p>
+          </div>
+
+          <div class="reveal space-y-3">
+            <figure class="overflow-hidden rounded-2xl">
+              <img
+                src="/images/storefront.jpg"
+                alt="Tampak depan Platon Coffee malam hari, panel kayu di tengah dan kursi di teras"
+                width="1200"
+                height="910"
+                class="aspect-[16/11] w-full object-cover"
+                loading="lazy"
+              />
+              <figcaption class="mt-2 text-xs text-ink-soft/70">
+                Bagian depan kedai: meja panjang di halaman dan kursi di teras.
+              </figcaption>
+            </figure>
+            <div class="grid gap-3 sm:grid-cols-[1fr_0.8fr]">
+              <figure class="overflow-hidden rounded-2xl">
+                <img
+                  src="/images/iced-latte.jpg"
+                  alt="Es kopi susu di gelas kaca di atas meja kayu"
+                  width="900"
+                  height="1200"
+                  class="aspect-[4/3] h-full w-full object-cover"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="flex flex-col justify-between rounded-2xl bg-olive p-5 text-paper">
+                <p class="text-[10px] tracking-[0.24em] text-paper/60 uppercase">Catatan</p>
+                <p class="mt-3 text-base leading-relaxed sm:text-lg">
+                  Tempatnya kecil dan ramai saat jam makan siang. Datang lebih awal kalau ingin
+                  meja di dalam.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu -->
+      <section
+        id="menu"
+        class="mx-auto max-w-7xl scroll-mt-20 border-t border-ink/10 px-5 py-16 sm:px-8 sm:py-24"
+      >
+        <div class="reveal max-w-2xl">
+          <p class="text-[11px] tracking-[0.28em] text-brick uppercase">02 — Menu</p>
+          <h2 class="font-display mt-5 text-3xl leading-tight sm:text-4xl lg:text-5xl">Menu</h2>
+          <p class="mt-5 text-base leading-relaxed text-ink-soft sm:text-lg">
+            Kopi, minuman non-kopi, menu dapur, dan roti. Harga dan ketersediaan ditanyakan
+            langsung ke tim di kedai.
+          </p>
+        </div>
+
+        <div
+          class="reveal mt-8 flex flex-wrap gap-2 sm:mt-10"
+          role="tablist"
+          aria-label="Kategori menu"
+        >
+          <button
+            type="button"
+            class="tab-btn rounded-full px-4 py-2 text-sm"
+            role="tab"
+            id="tab-kopi"
+            aria-controls="panel-kopi"
+            aria-selected="true"
+            data-tab="kopi"
+          >
+            Kopi
+          </button>
+          <button
+            type="button"
+            class="tab-btn rounded-full px-4 py-2 text-sm"
+            role="tab"
+            id="tab-nonkopi"
+            aria-controls="panel-nonkopi"
+            aria-selected="false"
+            tabindex="-1"
+            data-tab="nonkopi"
+          >
+            Non-kopi
+          </button>
+          <button
+            type="button"
+            class="tab-btn rounded-full px-4 py-2 text-sm"
+            role="tab"
+            id="tab-dapur"
+            aria-controls="panel-dapur"
+            aria-selected="false"
+            tabindex="-1"
+            data-tab="dapur"
+          >
+            Dapur
+          </button>
+          <button
+            type="button"
+            class="tab-btn rounded-full px-4 py-2 text-sm"
+            role="tab"
+            id="tab-roti"
+            aria-controls="panel-roti"
+            aria-selected="false"
+            tabindex="-1"
+            data-tab="roti"
+          >
+            Roti &amp; camilan
+          </button>
+        </div>
+
+        <div
+          id="panel-kopi"
+          data-panel="kopi"
+          role="tabpanel"
+          aria-labelledby="tab-kopi"
+          class="tab-panel mt-8 grid gap-x-14 sm:mt-10 sm:grid-cols-2"
+        >
+          <ul class="text-base sm:text-lg">
+            <li class="border-b border-ink/10 py-3">Espresso</li>
+            <li class="border-b border-ink/10 py-3">Dileto</li>
+            <li class="border-b border-ink/10 py-3">Long Black</li>
+            <li class="border-b border-ink/10 py-3">Cappuccino</li>
+            <li class="border-b border-ink/10 py-3">Cortado</li>
+            <li class="border-b border-ink/10 py-3">Piccolo</li>
+            <li class="border-b border-ink/10 py-3">Caffe Latte</li>
+            <li class="border-b border-ink/10 py-3">Affogato</li>
+          </ul>
+          <ul class="text-base sm:text-lg">
+            <li class="border-b border-ink/10 py-3">Caffe Mocha</li>
+            <li class="border-b border-ink/10 py-3">Salted Caramel Latte</li>
+            <li class="border-b border-ink/10 py-3">Hazelnut Latte</li>
+            <li class="border-b border-ink/10 py-3">Matcha Coffee</li>
+            <li class="border-b border-ink/10 py-3">Lime Black</li>
+            <li class="border-b border-ink/10 py-3">Oatly series (es)</li>
+            <li class="border-b border-ink/10 py-3">Corsa Latte botol 275 ml</li>
+            <li class="border-b border-ink/10 py-3">Corsa Latte botol 550 ml</li>
+          </ul>
+        </div>
+
+        <div
+          id="panel-nonkopi"
+          data-panel="nonkopi"
+          role="tabpanel"
+          aria-labelledby="tab-nonkopi"
+          class="tab-panel mt-8 hidden gap-x-14 sm:mt-10 sm:grid-cols-2"
+        >
+          <ul class="text-base sm:text-lg">
+            <li class="border-b border-ink/10 py-3">Platomic</li>
+            <li class="border-b border-ink/10 py-3">Iced Lychee Tea</li>
+            <li class="border-b border-ink/10 py-3">Yuzu Honey</li>
+            <li class="border-b border-ink/10 py-3">Yuzu Strawberry</li>
+            <li class="border-b border-ink/10 py-3">Chocolate</li>
+            <li class="border-b border-ink/10 py-3">Matcha Latte</li>
+          </ul>
+          <ul class="text-base sm:text-lg">
+            <li class="border-b border-ink/10 py-3">Pink Berry Smoothies</li>
+            <li class="border-b border-ink/10 py-3">Iced Tea</li>
+            <li class="border-b border-ink/10 py-3">Hot Tea (Twinings)</li>
+            <li class="border-b border-ink/10 py-3">Equil mineral</li>
+            <li class="border-b border-ink/10 py-3">Equil sparkling</li>
+          </ul>
+        </div>
+
+        <div
+          id="panel-dapur"
+          data-panel="dapur"
+          role="tabpanel"
+          aria-labelledby="tab-dapur"
+          class="tab-panel mt-8 hidden gap-x-14 sm:mt-10 sm:grid-cols-2"
+        >
+          <ul class="text-base sm:text-lg">
+            <li class="border-b border-ink/10 py-3">Mie Kari</li>
+            <li class="border-b border-ink/10 py-3">Nasi Goreng Kampung</li>
+            <li class="border-b border-ink/10 py-3">Mie Goreng Kampung</li>
+            <li class="border-b border-ink/10 py-3">Kwetiaw Goreng Kampung</li>
+            <li class="border-b border-ink/10 py-3">Nasi Telur Tauco</li>
+            <li class="border-b border-ink/10 py-3">Bistik Ayam</li>
+            <li class="border-b border-ink/10 py-3">Ayam Goreng Mentega</li>
+          </ul>
+          <ul class="text-base sm:text-lg">
+            <li class="border-b border-ink/10 py-3">Nasi Goreng Kambing Kebuli</li>
+            <li class="border-b border-ink/10 py-3">Tongseng Kambing</li>
+            <li class="border-b border-ink/10 py-3">Mie Nyemek</li>
+            <li class="border-b border-ink/10 py-3">Karaage Sambal Matah</li>
+            <li class="border-b border-ink/10 py-3">Karaage Sambal Hijau</li>
+            <li class="border-b border-ink/10 py-3">Ayam Kuning Kemangi</li>
+            <li class="border-b border-ink/10 py-3">Bandeng Kecombrang</li>
+          </ul>
+        </div>
+
+        <div
+          id="panel-roti"
+          data-panel="roti"
+          role="tabpanel"
+          aria-labelledby="tab-roti"
+          class="tab-panel mt-8 hidden gap-x-14 sm:mt-10 sm:grid-cols-2"
+        >
+          <ul class="text-base sm:text-lg">
+            <li class="border-b border-ink/10 py-3">Canele Mini (3 pcs)</li>
+            <li class="border-b border-ink/10 py-3">Banana Bread Original</li>
+            <li class="border-b border-ink/10 py-3">Cinnamon Roll</li>
+            <li class="border-b border-ink/10 py-3">Butter Croissant</li>
+            <li class="border-b border-ink/10 py-3">Apple Pie</li>
+            <li class="border-b border-ink/10 py-3">Kouign Amann</li>
+            <li class="border-b border-ink/10 py-3">Pain au Chocolat</li>
+            <li class="border-b border-ink/10 py-3">Almond Croissant</li>
+          </ul>
+          <ul class="text-base sm:text-lg">
+            <li class="border-b border-ink/10 py-3">Smoked Beef &amp; Mozzarella</li>
+            <li class="border-b border-ink/10 py-3">French Fries</li>
+            <li class="border-b border-ink/10 py-3">Smoked Beef Mushroom Quiche</li>
+            <li class="border-b border-ink/10 py-3">Sausage Bratwurst</li>
+            <li class="border-b border-ink/10 py-3">Tapegato</li>
+            <li class="border-b border-ink/10 py-3">Chicken Karaage</li>
+            <li class="border-b border-ink/10 py-3">Fried Combo (fries + karaage)</li>
+          </ul>
+        </div>
+
+        <p class="mt-8 text-sm text-ink-soft/80">
+          Menu bisa berubah tergantung stok harian. Untuk pesanan dalam jumlah banyak, menelepon
+          dulu lebih aman.
+        </p>
+      </section>
+
+      <!-- Foto -->
+      <section id="foto" class="scroll-mt-20 border-y border-ink/10 bg-cream py-16 sm:py-24">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8">
+          <div class="reveal flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p class="text-[11px] tracking-[0.28em] text-brick uppercase">03 — Foto</p>
+              <h2 class="font-display mt-5 text-3xl leading-tight sm:text-4xl lg:text-5xl">
+                Foto kedai dan menu
+              </h2>
+            </div>
+            <a
+              href="https://www.google.com/maps/place?q=place_id:ChIJvYkEOvf7aS4RRlEdI__gn1c"
+              target="_blank"
+              rel="noopener"
+              class="link-underline text-sm text-ink-soft hover:text-ink"
+            >
+              Semua foto di Google Maps
+            </a>
+          </div>
+
+          <div class="reveal mt-8 sm:mt-10" data-gallery>
+            <div class="overflow-hidden">
+              <div
+                data-gallery-track
+                class="flex gap-3 will-change-transform"
+                aria-label="Galeri foto Platon Coffee"
+              ></div>
+            </div>
+
+            <div class="mt-4 flex items-center justify-between gap-4">
+              <p class="text-xs text-ink-soft/80">Foto dari listing Google Maps Platon Coffee.</p>
+              <div class="flex shrink-0 gap-2">
+                <button
+                  type="button"
+                  data-gallery-prev
+                  aria-label="Foto sebelumnya"
+                  class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink/15 text-ink transition hover:border-brick hover:text-brick"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M14 6l-6 6 6 6"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  data-gallery-next
+                  aria-label="Foto berikutnya"
+                  class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink/15 text-ink transition hover:border-brick hover:text-brick"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M10 6l6 6-6 6"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ulasan -->
+      <section id="ulasan" class="mx-auto max-w-7xl scroll-mt-20 px-5 py-16 sm:px-8 sm:py-24">
+        <div class="reveal flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-[11px] tracking-[0.28em] text-brick uppercase">04 — Ulasan</p>
+            <h2 class="font-display mt-5 text-3xl leading-tight sm:text-4xl lg:text-5xl">Ulasan</h2>
+            <p class="mt-4 max-w-md text-base leading-relaxed text-ink-soft">
+              Ulasan asli dari Google Maps.
+            </p>
+          </div>
+
+          <a
+            href="https://www.google.com/maps/place?q=place_id:ChIJvYkEOvf7aS4RRlEdI__gn1c"
+            target="_blank"
+            rel="noopener"
+            class="flex items-center gap-4 self-start rounded-2xl border border-ink/12 bg-cream px-5 py-4 transition hover:border-ink/30 sm:px-6 sm:py-5 md:self-auto"
+          >
+            <span class="font-display text-4xl leading-none">4.7</span>
+            <span>
+              <span class="block text-base tracking-wide text-brick" aria-hidden="true">★★★★★</span>
+              <span class="mt-1 block text-sm text-ink-soft">402 ulasan Google</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="mt-8 grid gap-4 sm:mt-10 md:grid-cols-3">
+          <figure class="reveal flex flex-col rounded-2xl border border-ink/10 p-6 sm:p-7">
+            <p class="text-sm tracking-wide text-brick" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-4 flex-1 text-lg leading-relaxed">
+              “Great coffee, delicious bites, nice vibes and also friendly staff. Sitting outdoor
+              is quite and not too hot. Will come again for another wfc.”
+            </blockquote>
+            <figcaption class="mt-6 border-t border-ink/10 pt-4 text-sm text-ink-soft">
+              Irene Noviyanti · 25 Oktober 2025
+            </figcaption>
+          </figure>
+
+          <figure class="reveal flex flex-col rounded-2xl border border-ink/10 p-6 sm:p-7">
+            <p class="text-sm tracking-wide text-brick" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-4 flex-1 text-lg leading-relaxed">
+              “The place has good ambiance and quiet. A nice cafe to do WFC with delicious food and
+              beverages. The curry noodle (mie kari) quite good. The canele and the cake also has a
+              balance taste, not too sweet or creamy.”
+            </blockquote>
+            <figcaption class="mt-6 border-t border-ink/10 pt-4 text-sm text-ink-soft">
+              Shmily Ratna · 7 Oktober 2025
+            </figcaption>
+          </figure>
+
+          <figure class="reveal flex flex-col rounded-2xl border border-ink/10 p-6 sm:p-7">
+            <p class="text-sm tracking-wide text-brick" aria-hidden="true">★★★★★</p>
+            <blockquote class="mt-4 flex-1 text-lg leading-relaxed">
+              “I keep returning to this coffee shop. The coffee is genuinely delicious; each sip is
+              always satisfying. What stands out the most is their exceptional kastengel cake, and
+              their cold brew is a winner too.”
+            </blockquote>
+            <figcaption class="mt-6 border-t border-ink/10 pt-4 text-sm text-ink-soft">
+              Oesman Suryata · 30 Agustus 2025
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Lokasi -->
+      <section id="lokasi" class="scroll-mt-20 border-t border-ink/10 bg-cream py-16 sm:py-24">
+        <div class="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16">
+          <div class="reveal">
+            <p class="text-[11px] tracking-[0.28em] text-brick uppercase">05 — Lokasi</p>
+            <h2 class="font-display mt-5 text-3xl leading-tight sm:text-4xl lg:text-5xl">
+              Alamat dan jam buka
+            </h2>
+
+            <dl class="mt-8 space-y-6">
+              <div>
+                <dt class="text-xs text-ink-soft/70">Alamat</dt>
+                <dd class="mt-1.5 text-base leading-relaxed sm:text-lg">
+                  Ruko Chrystal Lane No. 21, Jl. Bayangkara Pusdiklantas,<br
+                    class="hidden sm:block"
+                  />
+                  Pakualam, Kec. Serpong Utara,<br class="hidden sm:block" />
+                  Kota Tangerang Selatan, Banten 15320
+                </dd>
+              </div>
+              <div>
+                <dt class="text-xs text-ink-soft/70">Telepon</dt>
+                <dd class="mt-1.5 text-base sm:text-lg">
+                  <a href="tel:+628119994133" class="link-underline hover:text-brick"
+                    >+62 811-9994-133</a
+                  >
+                </dd>
+              </div>
+              <div>
+                <dt class="text-xs text-ink-soft/70">Jam buka</dt>
+                <dd class="mt-2">
+                  <ul class="text-sm sm:text-base">
+                    <li class="hours-row flex justify-between border-b border-ink/10 py-2" data-day="1">
+                      <span class="hours-day">Senin</span><span>08.00–20.00</span>
+                    </li>
+                    <li class="hours-row flex justify-between border-b border-ink/10 py-2" data-day="2">
+                      <span class="hours-day">Selasa</span><span>08.00–20.00</span>
+                    </li>
+                    <li class="hours-row flex justify-between border-b border-ink/10 py-2" data-day="3">
+                      <span class="hours-day">Rabu</span><span>08.00–20.00</span>
+                    </li>
+                    <li class="hours-row flex justify-between border-b border-ink/10 py-2" data-day="4">
+                      <span class="hours-day">Kamis</span><span>08.00–20.00</span>
+                    </li>
+                    <li class="hours-row flex justify-between border-b border-ink/10 py-2" data-day="5">
+                      <span class="hours-day">Jumat</span><span>08.00–20.00</span>
+                    </li>
+                    <li class="hours-row flex justify-between border-b border-ink/10 py-2" data-day="6">
+                      <span class="hours-day">Sabtu</span><span>08.00–20.00</span>
+                    </li>
+                    <li class="hours-row flex justify-between border-b border-ink/10 py-2" data-day="0">
+                      <span class="hours-day">Minggu</span><span>08.00–20.00</span>
+                    </li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a
+                href="https://www.google.com/maps/dir/?api=1&amp;destination=-6.237491,106.6485182"
+                target="_blank"
+                rel="noopener"
+                class="inline-flex items-center gap-2 rounded-full bg-espresso px-6 py-3.5 text-base font-medium text-paper transition hover:bg-olive"
+              >
+                Petunjuk arah
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M7 17L17 7M9 7h8v8"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a
+                href="tel:+628119994133"
+                class="inline-flex items-center rounded-full border border-ink/20 px-6 py-3.5 text-base font-medium transition hover:border-ink/50"
+              >
+                Telepon
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <div
+              class="h-[320px] overflow-hidden rounded-2xl ring-1 ring-ink/10 sm:h-[420px] lg:h-full lg:min-h-[460px]"
+            >
+              <iframe
+                title="Peta lokasi Platon Coffee di Serpong Utara, Tangerang Selatan"
+                src="https://www.google.com/maps?q=-6.237491,106.6485182&amp;output=embed"
+                width="100%"
+                height="100%"
+                style="border: 0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p class="mt-3 text-xs text-ink-soft/70">
+              Parkir bayar di area ruko. Bisa bayar pakai kartu, debit, atau QRIS.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t-2 border-brick/70 bg-espresso text-paper/70">
+      <div class="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-16">
+        <div class="flex flex-col gap-10 sm:flex-row sm:justify-between">
+          <div>
+            <p class="font-display text-3xl text-paper">Platon Coffee</p>
+            <p class="mt-3 max-w-xs text-sm leading-relaxed">
+              Kopi, roti, dan menu harian di Ruko Crystal Lane. Buka tiap hari, 08.00–20.00.
+            </p>
+          </div>
+
+          <div class="grid gap-8 text-sm sm:grid-cols-2 sm:gap-14">
+            <div>
+              <p class="text-[10px] tracking-[0.24em] text-paper/40 uppercase">Alamat</p>
+              <p class="mt-3 max-w-[15rem] leading-relaxed">
+                Ruko Chrystal Lane No. 21, Pakualam, Serpong Utara, Tangerang Selatan 15320
+              </p>
+            </div>
+            <div>
+              <p class="text-[10px] tracking-[0.24em] text-paper/40 uppercase">Kontak</p>
+              <ul class="mt-3 space-y-2">
+                <li><a href="tel:+628119994133" class="hover:text-paper">+62 811-9994-133</a></li>
+                <li>
+                  <a
+                    href="https://www.google.com/maps/place?q=place_id:ChIJvYkEOvf7aS4RRlEdI__gn1c"
+                    target="_blank"
+                    rel="noopener"
+                    class="hover:text-paper"
+                    >Listing Google Maps</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10 border-t border-paper/10 pt-5 text-xs text-paper/40">
+          <div class="flex flex-col justify-between gap-2 sm:flex-row">
+            <p>Data dan foto dari listing Google Maps kedai.</p>
+            <p>Halaman contoh untuk presentasi, belum situs resmi.</p>
+          </div>
+          <p class="mt-4 text-[11px] tracking-[0.18em] uppercase">© 2026 Cysera</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

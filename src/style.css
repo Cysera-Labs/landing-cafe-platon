@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #faf8f4;
+  --color-paper-2: #f1ece3;
+  --color-cream: #f5ecdd;
+  --color-sand: #e8dcc7;
+  --color-ink: #1b1a18;
+  --color-ink-soft: #6d675e;
+  --color-oak: #c19a6b;
+  --color-oak-dark: #9d7749;
+  --color-espresso: #3e2f24;
+  --color-olive: #5f6b4d;
+  --color-sage: #8a957f;
+  --color-brick: #ad4630;
+
+  --font-display: "Instrument Serif", ui-serif, Georgia, serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: var(--color-espresso);
+    color: var(--color-paper);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-oak-dark);
+    outline-offset: 3px;
+  }
+}
+
+/* Reveal on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Quiet underline for inline links */
+.link-underline {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 1px;
+  transition: background-size 0.3s ease;
+}
+
+.link-underline:hover {
+  background-size: 0% 1px;
+}
+
+/* Menu tabs */
+.tab-btn {
+  border: 1px solid rgba(27, 26, 24, 0.15);
+  color: var(--color-ink-soft);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.tab-btn:hover {
+  border-color: rgba(173, 70, 48, 0.55);
+  color: var(--color-ink);
+}
+
+.tab-btn[aria-selected="true"] {
+  background-color: var(--color-ink);
+  border-color: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.tab-panel {
+  animation: panel-in 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Mobile nav overlay */
+.nav-overlay {
+  animation: overlay-in 0.32s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.nav-item {
+  animation: item-in 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: var(--d, 0ms);
+}
+
+/* Header shadow once the page scrolls */
+[data-header][data-scrolled="true"] {
+  box-shadow: 0 18px 30px -30px rgba(27, 26, 24, 0.6);
+}
+
+.hours-row[data-today="true"] {
+  color: var(--color-ink);
+}
+
+.hours-row[data-today="true"] .hours-day::after {
+  content: "hari ini";
+  margin-left: 0.5rem;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-brick);
+}
+
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes item-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .tab-panel,
+  .nav-overlay,
+  .nav-item {
+    animation: none;
+  }
+}
